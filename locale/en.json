@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Auto wide chat",
+    "description": "Widens the chat transcript to the widest width the width handles allow (conversation column width minus a 176px edge budget, minimum 640px), adapting automatically to every window and screen size. Install the bundle, then reload the page; no configuration. A width saved by dragging the transcript handles takes priority over the automatic one; with the transcript near full width the session side panel overlays its end instead of docking, and very wide windows produce long text lines. To restore the built-in width, remove the bundle, delete the dsh.conversation.contentWidth localStorage key, and reload."
+  }
+}
